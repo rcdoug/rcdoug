@@ -1,5 +1,6 @@
 ## Hi there 👋
-I'm currently working as the Engineering Manager for the University of Alabama EcoCAR team.
+
+Shoutout EcoCAR, support educational automotive engineering organizations!
 
 <!--
 **rcdoug/rcdoug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
